@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Universe — Explore Every AI Tool</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Syne:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Background Effects -->
+  <div class="bg-grid"></div>
+  <div class="bg-orb bg-orb-1"></div>
+  <div class="bg-orb bg-orb-2"></div>
+
+  <!-- ── NAVIGATION ── -->
+  <nav>
+    <div class="nav-inner">
+      <div class="nav-logo">
+        AI Universe <span>by Student Project</span>
+      </div>
+      <div class="nav-stats">
+        <div class="nav-stat">
+          <div class="nav-stat-num" id="total-count">50+</div>
+          <div class="nav-stat-label">AI Tools</div>
+        </div>
+        <div class="nav-stat">
+          <div class="nav-stat-num">10</div>
+          <div class="nav-stat-label">Categories</div>
+        </div>
+        <div class="nav-stat">
+          <div class="nav-stat-num">Free+</div>
+          <div class="nav-stat-label">Options</div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero fade-in">
+    <div class="hero-badge">🚀 Curated AI Directory 2025</div>
+    <h1>Explore Every <span class="gradient">AI Tool</span><br />in One Place</h1>
+    <p class="hero-sub">
+      Discover, compare, and launch 50+ AI tools — organized by category,
+      clearly marked as free, freemium, or paid.
+    </p>
+
+    <!-- Search Bar -->
+    <div class="search-wrap fade-in fade-in-delay-1">
+      <span class="search-icon">🔍</span>
+      <input
+        type="text"
+        id="search-input"
+        placeholder="Search AI tools, categories, or features…"
+      />
+    </div>
+  </section>
+
+  <!-- ── FILTERS ── -->
+  <section class="filters-section fade-in fade-in-delay-2">
+    <div class="filter-row">
+      <span class="filter-label">Pricing</span>
+      <button class="filter-btn active" data-filter="all">All Tools</button>
+      <button class="filter-btn" data-filter="free">
+        <span class="dot dot-free"></span>Free
+      </button>
+      <button class="filter-btn" data-filter="freemium">
+        <span class="dot dot-freemium"></span>Freemium
+      </button>
+      <button class="filter-btn" data-filter="paid">
+        <span class="dot dot-paid"></span>Paid
+      </button>
+    </div>
+  </section>
+
+  <!-- ── MAIN CONTENT (cards injected by JS) ── -->
+  <main class="main-content fade-in fade-in-delay-3" id="main-content">
+    <div class="empty-state" id="empty-state">
+      <div class="empty-icon">🤖</div>
+      <p>No AI tools match your search. Try different keywords.</p>
+    </div>
+  </main>
+
+  <!-- ── MODAL ── -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal" id="modal">
+      <div class="modal-top">
+        <div class="modal-logo" id="modal-logo"></div>
+        <div>
+          <div class="modal-title" id="modal-name"></div>
+          <div id="modal-badges" style="display:flex;gap:6px;margin-top:6px;"></div>
+        </div>
+        <button class="modal-close" onclick="closeModal()">✕ Close</button>
+      </div>
+      <p class="modal-desc" id="modal-desc"></p>
+      <div class="modal-section-title">Key Features</div>
+      <ul class="modal-features" id="modal-features"></ul>
+      <div class="modal-section-title">Pricing</div>
+      <div class="modal-pricing">
+        <div>
+          <div style="font-size:0.78rem;color:var(--text-dim)">Plan</div>
+          <div style="font-size:1rem;font-weight:600;color:var(--text)" id="modal-plan"></div>
+        </div>
+        <div style="text-align:right">
+          <div style="font-size:0.78rem;color:var(--text-dim)">Cost</div>
+          <div style="font-size:1rem;font-weight:600" id="modal-price"></div>
+        </div>
+      </div>
+      <a class="modal-cta" id="modal-link" href="#" target="_blank">Open Tool →</a>
+    </div>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <p>
+      <strong>AI Universe</strong> — Final Semester Project &nbsp;|&nbsp;
+      Curated collection of AI tools for education &amp; exploration
+    </p>
+    <p style="margin-top:4px">
+      All tools are property of their respective owners.
+      This directory is for educational purposes only.
+    </p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
